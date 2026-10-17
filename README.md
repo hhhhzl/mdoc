@@ -1,4 +1,4 @@
-# [RSS 2026] [Model-Based Diffusion Optimal Control for Multi-Robot Motion Planning](https://github.com/hhhhzl/mdoc)
+# [RSS 2026] [Model-Based Diffusion Optimal Control for Multi-Robot Motion Planning](https://hhhhzl.github.io/generative-dynamics/research/mdoc/)
 
 Welcome to our repository implementing MDOC, as presented in:
 
@@ -53,7 +53,7 @@ Welcome to our repository implementing MDOC, as presented in:
 ---
 
 ## Updates
-
+- **[2026-10-10]** We integrated our work into [Generative Dynamics](https://github.com/hhhhzl/genedynamics) Framework.
 - **[2026-04-27]** The work has been accepted to **RSS 2026** and open-sourced. 🎉🎉
 
 ---
